@@ -31,6 +31,8 @@ Consist of two parts:
 * Capitalized
 * In imperative present tense
 * Not end with period
+* Link it to a story (issue) by using #
+* If you worked with other people you may want to use @username to mention that the other person contributed
 
 Example:
 
@@ -44,7 +46,7 @@ Example:
 
 Example:
 ```
-Implement proper authorization for each service on development phase to validate during the API call.
+Implement proper authorization for each service on development phase to validate during the API call. #issue-number
 
 Access right management is used to check proper authorization to access an API by an employee or the employer.
 ```
