@@ -39,4 +39,28 @@ Due Date: September 15
 
 James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid, Roger Sioufi, Kenny Phan, Tony Yang
 
-In this meeting, we went over the progress of everyone..
+In this meeting, we discussed the progress of each person achievement, in summary, everyone completed their task more or less. Also, we created some new tasks and distributed amongst the team.
+
+**Task Division*
+- James
+  - 
+- Ghaith
+  - 
+- Agnes
+  - 
+- Zi Hao
+  - 
+- Daniel
+  - 
+- Marc
+  - 
+- Roger
+  - 
+- Kenny
+  - 
+- Tony
+  - 
+- Eyad
+  - 
+
+Due Date: September 27
