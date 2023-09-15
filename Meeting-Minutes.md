@@ -4,7 +4,19 @@ This page includes all the meeting minutes for this project.
 
 James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid, Roger Sioufi, Eyad Al Sweidan, Kenny Phan
 
-In this first meeting, we discussed the tech stack and the preference of everyone. Also, we distributed some starter tasks to everyone:
+In this first meeting, we discussed the tech stack and the preference of everyone. 
+
+**Frontend** (Eyad, Kenny, Daniel, Agnes, Marc, Roger, Zi Hao)
+React (Typescript)
+
+**Backend** (James, Ghaith, Kenny, Agnes, Eyad, Marc, Roger, Zi Hao)
+
+Express or Nest.js (Typescript)
+
+**Database** (James, Ghaith)
+Postgres
+
+Also, we distributed some starter tasks to everyone:
 
 * Project overview, stakeholder signing: James
 * Set up backend: Ghaith
@@ -27,3 +39,5 @@ Due Date: September 15
 **Participants**
 
 James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid, Roger Sioufi, Kenny Phan, Tony Yang
+
+In this meeting, we went over the progress of everyone..
