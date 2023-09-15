@@ -4,7 +4,9 @@ This page includes all the meeting minutes for this project.
 
 James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid, Roger Sioufi, Eyad Al Sweidan, Kenny Phan
 
-In this first meeting, we discussed the tech stack and the preference of everyone. 
+In this first meeting, we introduced the project proposal to everyone. We are building a website that will potentially replace the Concordia Curriculum Management System (CCMS) of Concordia University. The project will be named Concordia Curriculum Manager (CCM).
+
+Also, we discussed the tech stack and the preference for everyone. 
 
 **Frontend** (Eyad, Kenny, Daniel, Agnes, Marc, Roger, Zi Hao)
 * React (Typescript)
