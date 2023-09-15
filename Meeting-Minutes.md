@@ -1,0 +1,29 @@
+This page includes all the meeting minutes for this project.
+# Meeting #1 September 12, 2023 - 9:00
+**Participants**
+
+James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid, Roger Sioufi, Eyad Al Sweidan, Kenny Phan
+
+In this first meeting, we discussed the tech stack and the preference of everyone. Also, we distributed some starter tasks to everyone:
+
+* Project overview, stakeholder signing: James
+* Set up backend: Ghaith
+* Mockup: Daniel
+* Set up frontend: Marc, Eyad (create react project, set up routing, axios, general file structure, overall architecture, some base styles, end to end tests, config files, state management, etc) (for state management, up to you if you want a specialized library or just useContext hooks on the global level)
+* Set up CI: Tony (get tests running on PR and merge to main), ask Daniel for help if necessary
+* Figure out where to host: James, Ghaith
+* Write user stories, set up github: Kenny, Zi Hao
+* Project milestones document: Agnes (but not the domain diagram)
+* Domain diagram (of courses, curriculum, users, admins, etc): Agnes
+* Parse course dataset to DB: Roger
+* Curriculum dataset: ???
+
+Due Date: September 15
+
+***
+
+# Meeting #2 September, 2023 - 14:00
+
+**Participants**
+
+James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid, Roger Sioufi, Kenny Phan, Tony Yang
