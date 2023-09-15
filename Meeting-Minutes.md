@@ -7,14 +7,13 @@ James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc E
 In this first meeting, we discussed the tech stack and the preference of everyone. 
 
 **Frontend** (Eyad, Kenny, Daniel, Agnes, Marc, Roger, Zi Hao)
-React (Typescript)
+* React (Typescript)
 
 **Backend** (James, Ghaith, Kenny, Agnes, Eyad, Marc, Roger, Zi Hao)
-
-Express or Nest.js (Typescript)
+* Express or Nest.js (Typescript)
 
 **Database** (James, Ghaith)
-Postgres
+* Postgres
 
 Also, we distributed some starter tasks to everyone:
 
