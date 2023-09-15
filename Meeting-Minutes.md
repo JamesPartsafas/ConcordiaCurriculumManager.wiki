@@ -6,7 +6,7 @@ James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc E
 
 In this first meeting, we introduced the project proposal to everyone. We are building a website that will potentially replace the Concordia Curriculum Management System (CCMS) of Concordia University. The project will be named Concordia Curriculum Manager (CCM).
 
-Also, we discussed the tech stack and the preference for everyone. 
+We discussed the tech stack and the preference for everyone. 
 
 **Frontend** (Eyad, Kenny, Daniel, Agnes, Marc, Roger, Zi Hao)
 * React (Typescript)
@@ -17,7 +17,7 @@ Also, we discussed the tech stack and the preference for everyone.
 **Database** (James, Ghaith)
 * Postgres
 
-Also, we distributed some starter tasks to everyone:
+We distributed some starter tasks to everyone:
 
 * Project overview, stakeholder signing: James
 * Set up backend: Ghaith
