@@ -3,7 +3,7 @@
 Source: https://medium.com/@smail.oubaalla/how-to-name-your-react-component-conventions-b8daf3abc574
 
 ### files
-* camelCase
+* PascalCase
 
 ### Components 
 * Pascalcase
