@@ -1,5 +1,5 @@
 This page includes all the meeting minutes for this project.
-# Meeting #1 September 12, 2023 - 9:00
+# Meeting #1 September 9, 2023 - 9:00
 **Participants**
 
 James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid, Roger Sioufi, Eyad Al Sweidan, Kenny Phan
@@ -35,7 +35,7 @@ Due Date: September 15
 
 ***
 
-# Meeting #2 September, 2023 - 14:00
+# Meeting #2 September 15, 2023 - 14:00
 
 **Participants**
 
