@@ -17,5 +17,7 @@ Src
 *  components
 *  pages
 
+***
+
 * index.css for global styling
 * specific .css files for specific styling
