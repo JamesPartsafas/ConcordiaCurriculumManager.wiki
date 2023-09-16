@@ -29,7 +29,6 @@ We distributed some starter tasks to everyone:
 * Project milestones document: Agnes (but not the domain diagram)
 * Domain diagram (of courses, curriculum, users, admins, etc): Agnes
 * Parse course dataset to DB: Roger
-* Curriculum dataset: ???
 
 Due Date: September 15
 
