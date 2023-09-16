@@ -78,6 +78,6 @@ Due Date: September 27
 
 
 ***
-# Meeting Minute Contributors
-* Meeting Minutes #1 : Kenny Phan
-* Meeting Minutes #2 : Kenny Phan
+# Meeting Minutes Contributors
+* Meeting #1 : Kenny Phan
+* Meeting #2 : Kenny Phan
