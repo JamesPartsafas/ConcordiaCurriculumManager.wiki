@@ -40,28 +40,38 @@ Due Date: September 15
 
 James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid, Roger Sioufi, Kenny Phan, Tony Yang
 
-In this meeting, we discussed the progress of each person achievement, in summary, everyone completed their task more or less. Also, we created some new tasks and distributed amongst the team.
+In this meeting, we discussed the progress of each person , in summary, everyone completed their task more or less. Also, we created some new tasks and distributed amongst the team.
 
-**Task Division*
+*Task Division for this Sprint*
 - James
-  - 
+  - Get login working on frontend
+  - Set up endpoint to return course data and endpoint to create change course dossier and add course dossier, also add groups
 - Ghaith
-  - 
+  - Login system working with JWT and user roles with pre-seeding of users
+  - Dockerize app, make sure frontend loads on any url 
 - Agnes
-  - 
+  - Create a course browser page (if you have initiator role, clicking on one of them brings you to edit page) (Also have a “Create course button”)
+  - Finish milestone document
 - Zi Hao
-  - 
+  - Set up endpoint to return dossiers that you’ve submitted and and frontend where they’re all listed 
+  - Finalize the user stories and write the issues in Github 
 - Daniel
-  - 
+  - Get login working on frontend
+  - Continue on mockup
 - Marc
-  - 
+  - Get login working on frontend
+  - Look into potentially using Swagger 
 - Roger
-  - 
+  - Set up frontend to add/edit course
+  - Get navbar, footer, and page titles working 
 - Kenny
-  - 
+  - Finalize the user stories and write the issues in Github 
+  - Create script to reference courses to themselves
 - Tony
-  - 
+  - Set up endpoint and page for admins to add/remove users from group and give users initiator role
+    - Do the same bur for group masters
+  - Finish CI, make sure it runs ESLint 
 - Eyad
-  - 
+  - Set up endpoint to return dossiers that you’ve submitted and and frontend where they’re all listed 
 
 Due Date: September 27
