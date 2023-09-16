@@ -36,7 +36,7 @@ Consist of two parts:
 
 Example:
 
-`#5 Implement frontend UI for sign-in page`
+`Implement access right management`
 
 ### Body:
 * Separated with a blank line from the subject
