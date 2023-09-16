@@ -8,10 +8,10 @@ In this first meeting, we introduced the project proposal to everyone. We are bu
 
 We discussed the tech stack and each other’s preferences.
 
-**Frontend** (Eyad, Kenny, Daniel, Agnes, Marc, Roger, Zi Hao)
+**Frontend** (Eyad, Kenny, Daniel, Agnes, Marc, Roger, Zi Hao, Tony)
 * React (Typescript)
 
-**Backend** (James, Ghaith, Kenny, Agnes, Eyad, Marc, Roger, Zi Hao)
+**Backend** (James, Ghaith, Kenny, Agnes, Eyad, Marc, Roger, Zi Hao, Tony)
 * Express or Nest.js (Typescript)
 
 **Database** (James, Ghaith)
