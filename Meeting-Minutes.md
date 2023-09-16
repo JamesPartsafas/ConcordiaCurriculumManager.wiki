@@ -75,3 +75,9 @@ In this meeting, we discussed the progress of each person , in summary, everyone
   - Set up endpoint to return dossiers that you’ve submitted and and frontend where they’re all listed 
 
 Due Date: September 27
+
+
+***
+# Meeting Minute Contributors
+* Meeting Minutes #1 : Kenny Phan
+* Meeting Minutes #2 : Kenny Phan
