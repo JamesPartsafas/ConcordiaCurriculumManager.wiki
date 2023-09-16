@@ -1,4 +1,4 @@
-This page includes all the meeting minutes for this project.
+This wiki page details all meeting minutes.
 # Meeting #1 September 9, 2023 - 9:00
 **Participants**
 
