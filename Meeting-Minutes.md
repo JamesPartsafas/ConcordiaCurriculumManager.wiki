@@ -6,7 +6,7 @@ James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc E
 
 In this first meeting, we introduced the project proposal to everyone. We are building a better version of the Concordia Curriculum Management System (CCMS) of Concordia University. This project will be named Concordia Curriculum Manager (CCM).
 
-We discussed the tech stack and the preference for everyone. 
+We discussed the tech stack and each other’s preferences.
 
 **Frontend** (Eyad, Kenny, Daniel, Agnes, Marc, Roger, Zi Hao)
 * React (Typescript)
