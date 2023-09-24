@@ -76,8 +76,16 @@ During this meeting, we discussed everyone's progress, in summary, everyone has 
 
 Due Date: September 27
 
+***
+
+# Meeting #3: September 22, 2023 - 14:00
+
+**Participants**
+
+James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid,  Kenny Phan, Tony Yang, and our Stakeholder (Dr. Ali)
 
 ***
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
 * Meeting #2 : Kenny Phan
+* Meeting #3 : Agnes Croteau 
