@@ -82,9 +82,19 @@ Due Date: September 27
 
 **Participants**
 
-James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid,  Kenny Phan, Tony Yang, and our Stakeholder (Dr. Ali)
+James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid,  Kenny Phan, Tony Yang, Roger Sioufi, Dr. Ali Akgunduz.
 
 ***
+Key takeaways:
+1- A dossier can have multiple course changes/curriculum changes
+2- Any user can initiate (so we can just give users initiator role by default when they sign up)
+3- Only group masters can forward/reject/return
+4- In each faculty, department, school there are admins (there are multiple layers of admins)
+
+A dossier being a container of multiple changes is the big new info, but we can handle it.
+The planner link is updated continually.
+
+https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
 * Meeting #2 : Kenny Phan
