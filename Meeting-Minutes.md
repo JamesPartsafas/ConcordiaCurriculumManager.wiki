@@ -101,7 +101,21 @@ A dossier being a container of multiple changes is the big new info, but we can 
 The planner link is updated continually.
 
 https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit
+
+# Meeting #4 September 29, 2023 - 14:00
+
+Key Takeaways:
+
+1- Reminder to specify sub tasks in stories using a checkbox.
+
+2- Reminder to add # of story to each pull request.
+
+3- Tasks for Sprint 2 were added to the planner.
+
+4- After the implementation of CI/CD pipeline, tags must be added onto the pull requests to make the CI/CD tests work correctly to avoid linting errors.
+
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
 * Meeting #2 : Kenny Phan
 * Meeting #3 : Agnes Croteau 
+* Meeting #4 : Daniel Soldera
