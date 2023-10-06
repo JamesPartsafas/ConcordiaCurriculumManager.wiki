@@ -114,8 +114,27 @@ Key Takeaways:
 
 4- After the implementation of CI/CD pipeline, tags must be added onto the pull requests to make the CI/CD tests work correctly to avoid linting errors.
 
+# Meeting #5 October 6, 2023 - 14:00
+
+Work progress updates were received from everyone.
+
+1- James and Ghaith need to finalize a data model for curriculums
+
+2- Agnes has set up the development environment and will be in contact with Eyad
+
+3- Zi Hao and Kenny have set up the necessary dossier endpoints for this sprint
+
+4- Tony has to advance on setting up groups
+
+5- Marc and Roger will advance in their frontend tasks over the following days
+
+6- James has set up role-based authorization on the backend
+
+7- Ghaith has written and merged a new data seeder project
+
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
 * Meeting #2 : Kenny Phan
 * Meeting #3 : Agnes Croteau 
 * Meeting #4 : Daniel Soldera
+* Meeting #5 : James Partsafas
