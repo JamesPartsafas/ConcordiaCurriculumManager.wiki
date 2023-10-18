@@ -132,6 +132,45 @@ Work progress updates were received from everyone.
 
 7- Ghaith has written and merged a new data seeder project
 
+***
+
+# Meeting #6: October 13, 2023 - 14:00
+
+**Participants**
+
+James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid,  Kenny Phan, Tony Yang, Roger Sioufi.
+
+Not done:
+- Groups backend
+- Create favicon and title
+- Crease course browser page
+- Linking frontend with backend groups
+- Frontned for course modifying
+
+First release: iteration 4
+
+For the next sprint:
+- Deployment
+- Create an endpoint to get all users + fix admin forms
+- Create endpoint to get all info for a course
+- Fix issue of crashing on 20 subsequent requests
+- Make user email unique
+- Fix bugs in group endpoints
+- Group masters + add/remove endpoints for them
+- Don't allow admins to be added to groups
+- Create dossier details page
+- Create edit/delete dossiers endpoints and link it to frontend
+- Delete dossier button has black txt change it to white for styling
+- In service for initiate course creation: check if existing course state is accepted
+- Add logout functionality to header
+- Handle navigation through the site (header, homepage->dossier, dossier->details, homepage) 
+- Change navbar mockup
+- put header on every page
+- fix course page bugs
+- modify course page
+- on login/register, should haave a loading icon, thena  toast on successful login
+- write frontend tests
+
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
 * Meeting #2 : Kenny Phan
