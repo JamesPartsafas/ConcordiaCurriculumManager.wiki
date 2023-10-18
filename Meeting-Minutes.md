@@ -138,3 +138,4 @@ Work progress updates were received from everyone.
 * Meeting #3 : Agnes Croteau 
 * Meeting #4 : Daniel Soldera
 * Meeting #5 : James Partsafas
+* Meeting #6 : Tony Yang
