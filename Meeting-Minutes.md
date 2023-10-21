@@ -171,6 +171,32 @@ For the next sprint:
 - on login/register, should haave a loading icon, thena  toast on successful login
 - write frontend tests
 
+***
+
+# Meeting #7: October 13, 2023 - 14:00
+
+**Participants**
+
+Dr. Ali Akgunduz, James Partsafas, Ghaith Chrit, Daniel Soldera, Agnes Croteau.
+
+Key takeaways : 
+
+1- Stakeholder sign off (Drive).
+2- Demo "add-course".
+
+What the stakeholder notices:
+
+-SSO?
+-No visible dossier ID?
+-Must see : prerequisites, corequisites, course outline (upload), rationale (see PDF examples), resources implications ($), notes (general comments).
+-Add "Calendar" before "Description" (...)
+-Standardization instead of "patchwork", i.e. on the printout we could have virtual links (traceable, massive trigger).
+-Can delete courses too, example provided.
+-Equivalent course and anti-req exist too...
+-Next council meeting: 27th of October, EV-2.309, 2PM if anyone is interested to attend.
+
+
+
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
 * Meeting #2 : Kenny Phan
@@ -178,3 +204,4 @@ For the next sprint:
 * Meeting #4 : Daniel Soldera
 * Meeting #5 : James Partsafas
 * Meeting #6 : Tony Yang
+* Meeting #7 : Agnes Croteau
