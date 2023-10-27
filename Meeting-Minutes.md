@@ -212,7 +212,6 @@ James Partsafas, Ghaith Chrit, Zi Hao Tan, Daniel Soldera, Marc Eid, Kenny Phan,
 In this meeting, we discussed the updates on the work progress of everyone, and assigned new work for everyone for Iteration 1 (Sprint 4)
 
 - There is an issue with the navigation in the frontend caused by a race condition.
-- Create Dossier details page is not done. To be done in this sprint.
 
 Work to be done for this upcoming sprint:
 
