@@ -224,7 +224,18 @@ Work to be done for this upcoming sprint:
 - Create favicon and title
 - Create endpoint to get data for a course
 - Create endpoints for modifying and deleted CreateCourseRequests and ModifyCourseRequests
-
+- Create endpoint for DeleteCourseRequest and implemenent frontend
+- Fix login and register redirect bug (Race condition)
+- Continue dossier details page
+- Fix the CSS styling of all pages
+- Fix the navigation bar and the landing page
+- When removing a member from a group, it should also remove them from group master
+- Create seed group data and sample users for each group
+- Create endpoints for edit/delete groups
+- Fix the frontend for create group page
+- Fix issues with the my groups page
+- Fix issues with course browser and course details page
+- Write unit tests for the frontend
 
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
@@ -234,3 +245,4 @@ Work to be done for this upcoming sprint:
 * Meeting #5 : James Partsafas
 * Meeting #6 : Tony Yang
 * Meeting #7 : Agnes Croteau
+* Meeting #8 : Kenny Phan
