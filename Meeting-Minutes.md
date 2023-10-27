@@ -203,6 +203,27 @@ What the stakeholder notices:
 
 - Next council meeting: 27th of October, EV-2.309, 2PM if anyone is interested to attend.
 
+# Meeting #8: October 27, 2023 - 14:00
+
+**Participants**
+
+James Partsafas, Ghaith Chrit, Zi Hao Tan, Daniel Soldera, Marc Eid, Kenny Phan, Tony Yang, Roger Sioufi
+
+In this meeting, we discussed the updates on the work progress of everyone, and assigned new work for everyone for Iteration 1 (Sprint 4)
+
+- There is an issue with the navigation in the frontend caused by a race condition.
+- Create Dossier details page is not done. To be done in this sprint.
+
+Work to be done for this upcoming sprint:
+
+- Add JWT Data for InGroup and IsMasterOfGroups
+- Seed course references
+- Fix the add/modify course requests with new fields
+- Implement add/remove member from group pages
+- Fix frontend to correctly show manageable groups for group masters rather than all groups
+- Create favicon and title
+- Create endpoint to get data for a course
+- Create endpoints for modifying and deleted CreateCourseRequests and ModifyCourseRequests
 
 
 # Meeting Minutes Contributors
