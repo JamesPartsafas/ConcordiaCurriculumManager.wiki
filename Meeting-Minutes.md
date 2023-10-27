@@ -237,6 +237,9 @@ Work to be done for this upcoming sprint:
 - Fix issues with course browser and course details page
 - Write unit tests for the frontend
 
+***
+
+
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
 * Meeting #2 : Kenny Phan
