@@ -238,6 +238,26 @@ Work to be done for this upcoming sprint:
 
 ***
 
+# Meeting #7: October 20, 2023 - 14:00
+
+**Participants**
+
+James Partsafas, Ghaith Chrit, Daniel Soldera, Agnes Croteau, Zi Hao Tan, Eyad Al Sweidan, Marc Eid, Kenny Phan, Tony Yang, Roger Sioufi
+
+Key takeaways : 
+
+1- Demo went well, nothing major came up.
+
+2- Review of tasks (iteration 4) : done, still in progress, carry over, etc.
+
+3- Assignment of tasks for iteration 5 : this sprint goal is to finish the course requests (...).  
+
+4- Internal due date for iteration 5 is the 29th of November.
+
+5- Clarifications, explanations, miscellaneous questions and answers : as usual, the main reference for further details is the planner : 
+
+[the planner](https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit)
+
 
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
@@ -248,3 +268,4 @@ Work to be done for this upcoming sprint:
 * Meeting #6 : Tony Yang
 * Meeting #7 : Agnes Croteau
 * Meeting #8 : Kenny Phan
+* Meeting #9 : Agnes Croteau
