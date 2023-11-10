@@ -238,7 +238,7 @@ Work to be done for this upcoming sprint:
 
 ***
 
-# Meeting #7: October 20, 2023 - 14:00
+# Meeting #9: November 11, 2023 - 14:00
 
 **Participants**
 
@@ -248,7 +248,7 @@ Key takeaways :
 
 1- Demo went well, nothing major came up.
 
-2- Review of tasks (iteration 4) : done, still in progress, carry over, etc.
+2- Review of tasks (iteration 4) : discussed done, still in progress, carry over, etc.
 
 3- Assignment of tasks for iteration 5 : this sprint goal is to finish the course requests (...).  
 
