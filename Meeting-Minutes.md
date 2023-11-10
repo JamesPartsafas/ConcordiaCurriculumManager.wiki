@@ -254,9 +254,9 @@ Key takeaways :
 
 4- Internal due date for iteration 5 is the 29th of November.
 
-5- Clarifications, explanations, miscellaneous questions and answers : as usual, the main reference for further details is the planner : 
+5- Clarifications, explanations, miscellaneous questions and answers : as usual, the main reference for further details is :
 
-[the planner](https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit)
+[The planner](https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit)
 
 
 # Meeting Minutes Contributors
