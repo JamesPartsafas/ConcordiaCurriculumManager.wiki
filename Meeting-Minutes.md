@@ -258,6 +258,19 @@ Key takeaways :
 
 [The planner](https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit)
 
+# Meeting #10: November 25, 2023 - 14:00
+
+**Participants**
+
+James Partsafas, Ghaith Chrit, Daniel Soldera, Kenny Phan, Zi Hao Tan
+Key takeaways : 
+
+1- Progress discussed for sprint 5; James, Ghaith, Kenny, Zi Hao have worked on their parts, Daniel will be finishing shortly.
+
+2- UI discussed; the dossiers page will list the user's dossiers that are not yet submitted, then have a different table for dossiers under review, and a third table for dossiers requiring their review.
+
+3- Plans for sprint 6 discussed and confirmed; In sprint 6, much work will be focused on dossier review process.
+
 
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
@@ -269,3 +282,4 @@ Key takeaways :
 * Meeting #7 : Agnes Croteau
 * Meeting #8 : Kenny Phan
 * Meeting #9 : Agnes Croteau
+* Meeting #10 : James Partsafas
