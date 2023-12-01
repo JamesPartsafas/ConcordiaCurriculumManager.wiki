@@ -263,6 +263,7 @@ Key takeaways :
 **Participants**
 
 James Partsafas, Ghaith Chrit, Daniel Soldera, Kenny Phan, Zi Hao Tan
+
 Key takeaways : 
 
 1- Progress discussed for sprint 5; James, Ghaith, Kenny, Zi Hao have worked on their parts, Daniel will be finishing shortly.
