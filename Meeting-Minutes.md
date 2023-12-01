@@ -258,6 +258,8 @@ Key takeaways :
 
 [The planner](https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit)
 
+***
+
 # Meeting #10: November 25, 2023 - 14:00
 
 **Participants**
@@ -272,6 +274,7 @@ Key takeaways :
 
 3- Plans for sprint 6 discussed and confirmed; In sprint 6, much work will be focused on dossier review process.
 
+***
 
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
