@@ -296,6 +296,30 @@ Key takeaways :
 
 3- Assign work to every team member
 
+Work for the following sprint:
+- Do reject action on backend (James)
+- Do return action on backend (James)
+- Do forward action on backend (James)
+- Modify IsDossierOwner policy to return true if either 1: the dossier is unpublished and the user is the initiator of the dossier or 2: the dossier is published and the user is a member of the current reviewing group. (Ghaith)
+- Do backend of dossier discussion. The API endpoint needs to know the user sending the message, on behalf of what group they're messaging, and the message contents. (Ghaith)
+- Create dossier review page. On this page, have the discussions displayed and an input to post a new message. (Kenny)
+- Create dossier report backend endpoint (Zi Hao)
+- Modify endpoint that returns your dossiers so that it now returns dossiers that belong to you or that are under review by a group you're a part of (meaning they need your review). (Zi Hao)
+- Modify frontend dossiers page to show your dossiers you're working on, your dossiers under review, and the dossiers that need your review in 3 tables. (Daniel)
+- Do the search bar functionality for add users (Daniel, Tony)
+- Add equivalent courses and comments field to add-course and modify-course frontend (Roger)
+- Do editing of add-course and modify-course requests. (Roger, Marc, Zi Hao)
+- After submitting course creation/modification request, redirect to dossier details page. Also have Back button to return to dossier details (Roger)
+- Add selectors to dossier details page to choose the approval pipeline. Users can choose the groups they want as reviewers and in what order reviews should happen. (Marc, Roger)
+- On modification request, have the diff shown of old course vs new course. (Marc/Roger)
+- Create endpoints for edit/delete groups (Tony)
+- Make group names unique (Tony)
+- Fix issues with my groups page not displaying correct groups (Eyad)
+- Create edit/delete group pages/buttons (Eyad)
+- Fix issues with course browser and course details page (Agnes)
+- Style 404 page (Agnes)
+- Write frontend tests for various components (Agnes, Eyad)
+
 ***
 
 # Meeting Minutes Contributors
