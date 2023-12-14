@@ -276,6 +276,28 @@ Key takeaways :
 
 ***
 
+# Meeting #11: December 1, 2023 - 14:00
+
+**Participants**
+
+James Partsafas, Ghaith Chrit, Daniel Soldera, Agnes Croteau, Zi Hao Tan, Eyad Al Sweidan, Marc Eid, Kenny Phan, Tony Yang, Roger Sioufi
+
+Key takeaways : 
+
+1- Progress discussed for sprint 5; James, Ghaith, Kenny, Zi Hao have worked on their parts, Daniel will be finishing shortly.
+
+2- UI discussed; the dossiers page will list the user's dossiers that are not yet submitted, then have a different table for dossiers under review, and a third table for dossiers requiring their review.
+
+3- Plans for sprint 6 discussed and confirmed; In sprint 6, much work will be focused on dossier review process.
+
+1- Discussed tasks that were completed in previous sprint - course requests pages still need to be finalized
+
+2- Set goal for next sprint: create backend endpoints for the dossier review and discussion process
+
+3- Assign work to every team member
+
+***
+
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
 * Meeting #2 : Kenny Phan
@@ -287,3 +309,4 @@ Key takeaways :
 * Meeting #8 : Kenny Phan
 * Meeting #9 : Agnes Croteau
 * Meeting #10 : James Partsafas
+* Meeting #11 : James Partsafas
