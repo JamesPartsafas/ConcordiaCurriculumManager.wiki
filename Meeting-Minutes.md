@@ -320,6 +320,27 @@ Work for the following sprint:
 - Style 404 page (Agnes)
 - Write frontend tests for various components (Agnes, Eyad)
 
+# Meeting #12: December 22, 2023 - 14:20
+
+**Participants**
+
+James Partsafas, Ghaith Chrit, Daniel Soldera, Agnes Croteau, Zi Hao Tan, Marc Eid, Kenny Phan, Roger Sioufi
+
+Key Takeaways:
+
+1. Dossier Review page has a pull request up, Ghaith is still working on his backend portion.
+
+2. Fix for showing dossiers tables, and separate request to have a new page for requests requiring review, still awaiting backend from Zi Hau before Daniel Creates the new page based on the My Dossiers page.
+
+3. Additional changes requested for add/edit course, in particular requiring some fields be fixed, not nullable and adding some missing fields to edit.
+
+4. Went over review process for dossiers for clarity
+
+5. Slight edits made to planner to include additions from meeting.
+
+Meeting lasted from 2:20 to 2:55pm on the 22nd of December, 2023
+
+
 ***
 
 # Meeting Minutes Contributors
@@ -334,3 +355,4 @@ Work for the following sprint:
 * Meeting #9 : Agnes Croteau
 * Meeting #10 : James Partsafas
 * Meeting #11 : James Partsafas
+* Meeting #12 : Daniel Soldera
