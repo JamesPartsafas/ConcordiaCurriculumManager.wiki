@@ -377,3 +377,4 @@ Key Takeaways:
 * Meeting #10 : James Partsafas
 * Meeting #11 : James Partsafas
 * Meeting #12 : Daniel Soldera
+* Meeting #13 : Kenny Phan
