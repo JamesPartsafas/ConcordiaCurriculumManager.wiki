@@ -320,6 +320,8 @@ Work for the following sprint:
 - Style 404 page (Agnes)
 - Write frontend tests for various components (Agnes, Eyad)
 
+***
+
 # Meeting #12: December 22, 2023 - 14:20
 
 **Participants**
@@ -334,12 +336,31 @@ Key Takeaways:
 
 3. Additional changes requested for add/edit course, in particular requiring some fields be fixed, not nullable and adding some missing fields to edit.
 
-4. Went over review process for dossiers for clarity
+4. Went over review process for dossiers for clarity.
 
 5. Slight edits made to planner to include additions from meeting.
 
 Meeting lasted from 2:20 to 2:55pm on the 22nd of December, 2023
 
+
+***
+
+# Meeting #13: December 29, 2023 - 14:00
+
+**Participants**
+
+James Partsafas, Daniel Soldera, Agnes Croteau, Kenny Phan
+
+In this meeting, we discussed the work done for Iteration 6, and we setup and assigned new tasks to everyone for Iteration 7.
+
+
+Key Takeaways:
+
+1. The project is well on pace to finish: course request & review functionalities are almost done.
+
+2. In this Iteration 7, we will focus on finishing up the Course Requests Page, the Dossier Details Page, and the Dossier Review Page. We will start working on the Dossier Report Page.
+
+3- Assign work to every team member:
 
 ***
 
