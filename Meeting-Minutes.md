@@ -353,7 +353,6 @@ James Partsafas, Daniel Soldera, Agnes Croteau, Kenny Phan
 
 In this meeting, we discussed the work done for Iteration 6, and we setup and assigned new tasks to everyone for Iteration 7.
 
-
 Key Takeaways:
 
 1. The project is well on pace to finish: course request & review functionalities are almost done.
@@ -361,6 +360,40 @@ Key Takeaways:
 2. In this Iteration 7, we will focus on finishing up the Course Requests Page, the Dossier Details Page, and the Dossier Review Page. We will start working on the Dossier Report Page.
 
 3- Assign work to every team member:
+
+- Fix versioning for course creation (version should not always be 1) (James)
+- Set up curriculums (James)
+- Set up email notifications. For now, just send an email to the dossier initiator when his dossier has been accepted telling him his changes were approved (Ghaith)
+- Are course references working correctly? Even on newly created or modified courses? (Ghaith)
+- Write endpoint for getting changes across all dossiers (meaning changes compared to the published courses, including in what dossier the change was made). (Zi Hao)
+- Don’t allow duplicate requests (multiple creation/modification/deletion requests for the same course) within a dossier. (Zi Hao)
+- Finish dossier review page functionality (link it up to backend endpoints for posting comments and forward/return/reject buttons. Return button should be grayed-out if it’s in the initial approval stage. If it’s in the final stage, the forward button should be relabelled “Accept Changes”. Create “Back” navigation button to go to dossiers requiring review page.) (Kenny)
+- Add equivalent courses and comments field to add-course and modify-course frontend (Roger)
+- Do editing of add-course and modify-course requests. (Roger, Marc, and Zi Hao)
+- After submitting course creation/modification request, redirect to dossier details page. Also have Back button to return to dossier details (Roger)
+- Add selectors to dossier details page to choose the approval pipeline. Users can choose the groups they want as reviewers and in what order reviews should happen. Simple way to do this is to query the get all groups endpoint then have various dropdowns. The default pipeline should be: department curriculum committee -> department council -> faculty undergaduate committee -> faculty council -> APC committee -> senate. After submitting, redirect user to dossiers page. (Marc, Roger)
+- On modification request, have the diff shown of old course vs new course. This diff has to be reusable, because it'll be in other pages like dossier report page. In UI, we'll have current version and new version columns/rows. When editing, for the current version changes are in blue, old changes are in red and crossed through. "new version" column has only what finalized look will be (if time allows) (Marc/Roger)
+New stuff for Marc and Roger:
+- Create dossier report page (to view the dossier report, there should be buttons to access it in the dossiers page, the dossier details page, and the dossier review page) (Marc, Roger)
+- Make sure when the dossier is submitted (meaning it’s in any state except Created), when going to the dossier details page, the selectors to submit a dossier are hidden. (Marc, Roger)
+- Fix bug with admin login. Sometimes when logging in as an admin and immediately try going to manageable groups page, it sends you back to the login page. If then you manually type in the url to go to home page and then click manageable groups button, it brings you correctly to that page. Seems to be some sort of race condition. (Marc)
+- If time allows, do one of two things (you pick, you know the frontend better than me) either make page to display all changes from published courses (with a new endpoint Zi Hao is making this sprint). Alternatively, you can make any fixes and changes around the frontend for better UI wherever it stands out to you (including making pages like the request pages responsive) (Marc, Roger).
+- In dossiers page, created dossiers table should have buttons to edit, delete, view details, and view report. In the other 3 tables, there should only be buttons to view the dossier report. In the dossiers under review page, there should be buttons to view dossier details, view dossier review page, and view dossier report (Daniel)
+Put some margin underneath the bottom table of the dossiers page so it’s not touching the bottom of the screen (Daniel)
+- On dossiers page, relabel navigation buttons to “Return to home” and “Dossiers to Review”. On dossiers requiring review page, create navigation buttons “Return to home” and “My dossiers” (Daniel)
+- Display rationale/comments for requests in dossier details (Daniel)
+- Update mockup to include new pages (Daniel)
+- Create endpoints for edit/delete groups (groups should only be deletable if they are in no approval stages at all) (Tony)
+- Make group names unique (Very simple, just see how emails were made unique in DbContext file) (Tony)
+- Don’t allow groups to be created with empty name (Tony)
+- Create endpoint to return all courses for a certain subject (eg SOEN or COMP) (Tony)
+- Fix issues with my groups page not displaying correct groups (Eyad)
+- If you have too many groups in the manageable groups page, it starts overflowing into the navbar rather than correctly displaying (Eyad)
+- Create edit/delete group pages/buttons (Eyad)
+- Fix issues with course details page (Agnes)
+- Style 404 page (Agnes)
+- Write frontend tests everywhere (Agnes, Eyad)
+
 
 ***
 
