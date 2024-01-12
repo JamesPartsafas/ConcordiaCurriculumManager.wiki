@@ -391,6 +391,22 @@ Put some margin underneath the bottom table of the dossiers page so it’s not t
 
 ***
 
+# Meeting #14 : January 12, 2024 - 14:00
+
+**Participants**
+
+James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Marc Eid, Roger Sioufi, Eyad Al Sweidan, Kenny Phan, Tony Yang
+
+In this meeting, we discussed the work done for Iteration 7, and we setup and assigned new tasks to everyone for Iteration 8 which is also Release 2 (30%).
+
+Key Takeaways:
+
+1) Individual videos (not per issue, please read new emails from Peter Rigby) will be needed next to your name in milestones document for release 2.
+2) As usual the most relevant document for updates is : [the planner](https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit) 
+
+
+***
+
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
 * Meeting #2 : Kenny Phan
