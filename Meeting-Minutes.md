@@ -407,6 +407,19 @@ Key Takeaways:
 
 ***
 
+# Meeting #15 : February 9, 2024 - 10:00
+
+**Participants**
+
+James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Eyad Al Sweidan, Kenny Phan, Tony Yang
+
+
+In this meeting, we discussed the work done for Iteration 9, and we setup and assigned new tasks to everyone for Iteration 10.
+
+In this regards and as always, [the planner](https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit)is updated continually.
+
+***
+
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
 * Meeting #2 : Kenny Phan
@@ -422,3 +435,4 @@ Key Takeaways:
 * Meeting #12 : Daniel Soldera
 * Meeting #13 : Kenny Phan
 * Meeting #14 : Agnes Croteau
+* Meeting #15 : Agnes Croteau
