@@ -416,7 +416,7 @@ James Partsafas, Ghaith Chrit, Agnes Croteau, Zi Hao Tan, Daniel Soldera, Eyad A
 
 In this meeting, we discussed the work done for Iteration 9, and we setup and assigned new tasks to everyone for Iteration 10.
 
-In this regards and as always, [the planner](https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit)is updated continually.
+In this regards and as always, [the planner](https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit) is updated continually.
 
 ***
 
