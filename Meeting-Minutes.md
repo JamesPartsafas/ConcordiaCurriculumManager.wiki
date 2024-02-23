@@ -420,6 +420,21 @@ In this regards and as always, [the planner](https://docs.google.com/document/d/
 
 ***
 
+# Meeting #16 : February 23, 2024 - 10:00
+
+**Participants**
+
+James Partsafas, Ghaith Chrit, Eyad Al Sweidan, Kenny Phan, Marc Eid, Roger Sioufi
+
+In this meeting, we discussed the work done for Iteration 10 , and we setup and assigned new tasks to everyone for Iteration 11.
+
+Key Takeaways:
+- We are almost done with the project. We plan on finishing everything by the end of next sprint (Iteration 12).
+- The final sprint will be focused on bug fixing and polishing everything.
+- The new work for everyone is shown as usual in the planner: (https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit).
+
+***
+
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
 * Meeting #2 : Kenny Phan
@@ -436,3 +451,4 @@ In this regards and as always, [the planner](https://docs.google.com/document/d/
 * Meeting #13 : Kenny Phan
 * Meeting #14 : Agnes Croteau
 * Meeting #15 : Agnes Croteau
+* Meeting #16 : Kenny Phan
