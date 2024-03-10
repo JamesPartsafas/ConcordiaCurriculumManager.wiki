@@ -435,6 +435,21 @@ Key Takeaways:
 
 ***
 
+# Meeting #17 : March 8, 2024 - 10:00
+
+**Participants**
+
+James Partsafas, Ghaith Chrit, Eyad Al Sweidan, Kenny Phan, Marc Eid, Roger Sioufi, Zi Hao Tan
+
+In this meeting, we discussed the work done for Iteration 11 , and we setup and assigned new tasks to everyone for Iteration 12.
+
+Key Takeaways:
+- We are aiming to complete all features by the end of this sprint, and spend the final sprint debugging any issues and polishing the project.
+- The final sprint will be focused on bug fixing and polishing everything.
+- The new work for everyone is shown as usual in the planner: (https://docs.google.com/document/d/13WGFbU38UDZB1ICjzlgQkoz-dcDv5yz7fY3MMA3lTh0/edit).
+
+***
+
 # Meeting Minutes Contributors
 * Meeting #1 : Kenny Phan
 * Meeting #2 : Kenny Phan
@@ -452,3 +467,4 @@ Key Takeaways:
 * Meeting #14 : Agnes Croteau
 * Meeting #15 : Agnes Croteau
 * Meeting #16 : Kenny Phan
+* Meeting #17 : James Partsafas
