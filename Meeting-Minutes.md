@@ -454,7 +454,7 @@ Key Takeaways:
 
 **Participants**
 
-James Partsafas, Ghaith Chrit, Eyad Al Sweidan, Kenny Phan, Marc Eid, Roger Sioufi
+James Partsafas, Ghaith Chrit, Eyad Al Sweidan, Kenny Phan, Marc Eid, Roger Sioufi, Daniel Soldera, Tony Yang
 
 In this meeting, we discussed the work done for Iteration 12 , and we setup and assigned new tasks to everyone for the last Iteration.
 
